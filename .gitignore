@@ -11,3 +11,6 @@ node_modules/
 # Logs
 *.log
 npm-debug.log*
+
+# How the walkthrough video is made: card texts and the raw recording
+video/

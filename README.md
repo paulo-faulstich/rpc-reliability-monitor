@@ -12,7 +12,7 @@ once, compares what each returns, and recommends a primary provider with ranked 
 
 Walkthrough of the interface, replaying real readings captured from the three providers (28 Nov 2026):
 
-https://github.com/user-attachments/assets/83ad60c7-5525-4ff1-b5a9-4f302a2fae75
+https://github.com/user-attachments/assets/8bd7c53a-f51f-405b-a40b-48e189329641
 
 ## The problem
 
