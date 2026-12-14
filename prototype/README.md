@@ -14,7 +14,12 @@ This is intentionally lightweight. It uses raw JSON-RPC calls instead of a Web3 
 
 ## Demo
 
-https://github.com/user-attachments/assets/9e2a751c-d79b-4629-8321-3da93f34a30f
+<details>
+<summary><picture><img src="../docs/media/demo.svg" width="95%" alt="Expand the RPC Reliability Monitor demo (1:06)"></picture></summary>
+
+https://github.com/user-attachments/assets/f3f87dfc-5cf3-4001-9380-13e27823f38a
+
+</details>
 
 The live dashboard querying multiple RPC providers, comparing latency and freshness, and recommending a primary with fallbacks.
 

@@ -8,11 +8,16 @@ once, compares what each returns, and recommends a primary provider with ranked 
 > not production software. Built to understand RPC infrastructure from the product side:
 > what to measure, what "healthy" means, and when to route around a provider.
 
+<details>
+<summary><picture><img src="docs/media/demo.svg" width="95%" alt="Expand the RPC Reliability Monitor demo (1:06)"></picture></summary>
+
+https://github.com/user-attachments/assets/f3f87dfc-5cf3-4001-9380-13e27823f38a
+
+Walkthrough of the interface, replaying real readings captured from the three providers (28 Nov 2026).
+
 ![Live dashboard comparing Alchemy, Infura and a public node on the same Chainlink BTC/USD feed](prototype/docs/dashboard.png)
 
-Walkthrough of the interface, replaying real readings captured from the three providers (28 Nov 2026):
-
-https://github.com/user-attachments/assets/8bd7c53a-f51f-405b-a40b-48e189329641
+</details>
 
 ## The problem
 
